@@ -1,0 +1,288 @@
+:root {
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #10243f;
+  background: radial-gradient(circle at 20% 0%, #eef6ff, #f6efe7 55%, #f7f8fb 100%);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  width: min(1100px, 94vw);
+  margin: 0 auto;
+  padding: 1.5rem 0 2.5rem;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.25rem;
+}
+
+.app-title {
+  margin: 0;
+  font-size: clamp(1.35rem, 2.3vw, 2rem);
+  letter-spacing: -0.02em;
+}
+
+.topnav {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #12325f;
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid #c4d7ed;
+  font-weight: 600;
+  background: transparent;
+  cursor: pointer;
+}
+
+.nav-link-active {
+  background: #12325f;
+  color: #ffffff;
+  border-color: #12325f;
+}
+
+.nav-cta {
+  background: #12325f;
+  color: #ffffff;
+  border-color: #12325f;
+}
+
+.content {
+  display: grid;
+  gap: 1rem;
+}
+
+.page-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 1rem;
+}
+
+.panel {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(8px);
+  border: 1px solid #d6e4f3;
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 10px 24px rgba(25, 52, 84, 0.08);
+  grid-column: span 6;
+}
+
+.panel-wide {
+  grid-column: span 12;
+}
+
+.panel-title {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.panel-subtitle {
+  margin: 0.3rem 0 0;
+  color: #4f6280;
+}
+
+.kpi-row {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.7rem;
+}
+
+.kpi-card {
+  border-radius: 12px;
+  border: 1px solid #d8e4f2;
+  padding: 0.75rem;
+  background: linear-gradient(180deg, #fcfdff, #f0f6fc);
+}
+
+.kpi-label {
+  margin: 0;
+  color: #5b6f8c;
+  font-size: 0.9rem;
+}
+
+.kpi-value {
+  font-size: 1.1rem;
+}
+
+.expense-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.9rem;
+}
+
+.expense-table th,
+.expense-table td {
+  text-align: left;
+  padding: 0.65rem;
+  border-bottom: 1px solid #dce7f4;
+}
+
+.expense-table th {
+  color: #445d7f;
+}
+
+.expense-table td:last-child {
+  width: 120px;
+}
+
+.expense-form {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.expense-form label {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 600;
+  color: #193659;
+}
+
+.expense-form input,
+.expense-form select,
+.expense-form textarea {
+  border: 1px solid #c7d9ec;
+  border-radius: 10px;
+  padding: 0.6rem;
+  font: inherit;
+}
+
+.expense-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.expense-form-full {
+  grid-column: span 2;
+}
+
+.expense-form-actions {
+  grid-column: span 2;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.primary-btn,
+.danger-btn {
+  border: none;
+  border-radius: 10px;
+  padding: 0.6rem 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background: #12325f;
+  color: #ffffff;
+}
+
+.danger-btn {
+  background: #fde8e6;
+  color: #8e2c22;
+}
+
+.danger-btn:disabled,
+.primary-btn:disabled {
+  opacity: 0.65;
+}
+
+.auth-panel {
+  max-width: 420px;
+  margin: 2rem auto;
+}
+
+.auth-form {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.auth-form label {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 600;
+  color: #193659;
+}
+
+.auth-form input {
+  border: 1px solid #c7d9ec;
+  border-radius: 10px;
+  padding: 0.6rem;
+  font: inherit;
+}
+
+.auth-form button {
+  border: none;
+  border-radius: 10px;
+  padding: 0.65rem 1rem;
+  color: #fff;
+  background: #12325f;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-form button:disabled {
+  opacity: 0.65;
+}
+
+.error-text {
+  color: #a93a31;
+}
+
+.auth-switch-text {
+  margin: 0;
+  color: #4f6280;
+  font-weight: 500;
+}
+
+.auth-switch-text a {
+  color: #12325f;
+  font-weight: 700;
+}
+
+@media (max-width: 800px) {
+  .panel {
+    grid-column: span 12;
+  }
+
+  .app-shell {
+    width: 95vw;
+  }
+
+  .expense-form {
+    grid-template-columns: 1fr;
+  }
+
+  .expense-form-full,
+  .expense-form-actions {
+    grid-column: span 1;
+  }
+}
